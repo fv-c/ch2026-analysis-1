@@ -348,7 +348,91 @@
 			</section>
 
 			<section>
-				<p>To be continued...</p>
+				<section>
+					<h3>Pitch-Class Sets (pcs)</h3>
+					<img width="40" height="40" alt="" class="downArrow"
+						src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjwhRE9DVFlQRSBzdmcgIFBVQkxJQyAnLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4nICAnaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkJz48c3ZnIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDMyIDMyIiBoZWlnaHQ9IjMycHgiIGlkPSLQodC70L7QuV8xIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMycHgiIHhtbDpzcGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPjxwYXRoIGQ9Ik0yNC4yODUsMTEuMjg0TDE2LDE5LjU3MWwtOC4yODUtOC4yODhjLTAuMzk1LTAuMzk1LTEuMDM0LTAuMzk1LTEuNDI5LDAgIGMtMC4zOTQsMC4zOTUtMC4zOTQsMS4wMzUsMCwxLjQzbDguOTk5LDkuMDAybDAsMGwwLDBjMC4zOTQsMC4zOTUsMS4wMzQsMC4zOTUsMS40MjgsMGw4Ljk5OS05LjAwMiAgYzAuMzk0LTAuMzk1LDAuMzk0LTEuMDM2LDAtMS40MzFDMjUuMzE5LDEwLjg4OSwyNC42NzksMTAuODg5LDI0LjI4NSwxMS4yODR6IiBmaWxsPSIjMTIxMzEzIiBpZD0iRXhwYW5kX01vcmUiLz48Zy8+PGcvPjxnLz48Zy8+PGcvPjxnLz48L3N2Zz4=" />
+				</section>
+				<section>
+					<ul>
+						<li>Unordered collections of pitch classes</li>
+						<li>Register, doublings, and voicing are ignored</li>
+						<li>Example: {0,4,7} = any major-triad transposition in pc-space</li>
+					</ul>
+				</section>
+				<section>
+					<h4>From notes to pcs</h4>
+					<ul style="font-size: .8em;">
+						<li>D4–A4–F♯5–D6 → pcs {2, 9, 6, 2}</li>
+						<li>Remove duplicates → {2, 6, 9}</li>
+						<li>Order does not matter yet</li>
+					</ul>
+				</section>
+			</section>
+
+			<section>
+				<section>
+					<h3>Normal Order</h3>
+					<img width="40" height="40" alt="" class="downArrow"
+						src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjwhRE9DVFlQRSBzdmcgIFBVQkxJQyAnLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4nICAnaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkJz48c3ZnIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDMyIDMyIiBoZWlnaHQ9IjMycHgiIGlkPSLQodC70L7QuV8xIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMycHgiIHhtbDpzcGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPjxwYXRoIGQ9Ik0yNC4yODUsMTEuMjg0TDE2LDE5LjU3MWwtOC4yODUtOC4yODhjLTAuMzk1LTAuMzk1LTEuMDM0LTAuMzk1LTEuNDI5LDAgIGMtMC4zOTQsMC4zOTUtMC4zOTQsMS4wMzUsMCwxLjQzbDguOTk5LDkuMDAybDAsMGwwLDBjMC4zOTQsMC4zOTUsMS4wMzQsMC4zOTUsMS40MjgsMGw4Ljk5OS05LjAwMiAgYzAuMzk0LTAuMzk1LDAuMzk0LTEuMDM2LDAtMS40MzFDMjUuMzE5LDEwLjg4OSwyNC42NzksMTAuODg5LDI0LjI4NSwxMS4yODR6IiBmaWxsPSIjMTIxMzEzIiBpZD0iRXhwYW5kX01vcmUiLz48Zy8+PGcvPjxnLz48Zy8+PGcvPjxnLz48L3N2Zz4=" />
+				</section>
+				<section>
+					<ul>
+						<li>Arrange pcs in ascending order within the smallest span</li>
+						<li>If tie: choose the ordering most packed to the left</li>
+						<li>Gives a consistent “shape” for comparison</li>
+					</ul>
+				</section>
+				<section>
+					<h4>Example</h4>
+					<p class="formula">Set: {0, 1, 5, 8}</p>
+					<p style="font-size: .75em;">Rotations: [0,1,5,8] / [1,5,8,0] / [5,8,0,1] / [8,0,1,5]</p>
+					<p>Normal order: <strong>[8,0,1,5]</strong> (most compact, left-packed)</p>
+				</section>
+			</section>
+
+			<section>
+				<h3>Transposition and Inversion</h3>
+				<ul>
+					<li class="formula">\[T_n(x)=x+n\;\text{(mod 12)}\]</li>
+					<li class="formula">\[I_n(x)=n-x\;\text{(mod 12)}\]</li>
+					<li>T preserves interval succession; I mirrors it</li>
+					<li>Set classes are usually defined under Tn/I equivalence</li>
+				</ul>
+			</section>
+
+			<section>
+				<section>
+					<h3>Prime Form</h3>
+					<img width="40" height="40" alt="" class="downArrow"
+						src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjwhRE9DVFlQRSBzdmcgIFBVQkxJQyAnLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4nICAnaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkJz48c3ZnIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDMyIDMyIiBoZWlnaHQ9IjMycHgiIGlkPSLQodC70L7QuV8xIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMycHgiIHhtbDpzcGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPjxwYXRoIGQ9Ik0yNC4yODUsMTEuMjg0TDE2LDE5LjU3MWwtOC4yODUtOC4yODhjLTAuMzk1LTAuMzk1LTEuMDM0LTAuMzk1LTEuNDI5LDAgIGMtMC4zOTQsMC4zOTUtMC4zOTQsMS4wMzUsMCwxLjQzbDguOTk5LDkuMDAybDAsMGwwLDBjMC4zOTQsMC4zOTUsMS4wMzQsMC4zOTUsMS40MjgsMGw4Ljk5OS05LjAwMiAgYzAuMzk0LTAuMzk1LDAuMzk0LTEuMDM2LDAtMS40MzFDMjUuMzE5LDEwLjg4OSwyNC42NzksMTAuODg5LDI0LjI4NSwxMS4yODR6IiBmaWxsPSIjMTIxMzEzIiBpZD0iRXhwYW5kX01vcmUiLz48Zy8+PGcvPjxnLz48Zy8+PGcvPjxnLz48L3N2Zz4=" />
+				</section>
+				<section>
+					<ul>
+						<li>Canonical representative of a set class</li>
+						<li>Compare normal order of the set and of its inversion</li>
+						<li>Transpose chosen form so first pc becomes 0</li>
+						<li>Result is written in brackets, e.g. <span class="formula">[0,1,4,6]</span></li>
+					</ul>
+				</section>
+				<section>
+					<h4>Worked example</h4>
+					<ul style="font-size: .78em;">
+						<li>Given set: {2, 5, 6, 9}</li>
+						<li>Normal order: [5,6,9,2] → transposed to 0: [0,1,4,9]</li>
+						<li>Inversion I0: {10,7,6,3} → normal: [3,6,7,10] → to 0: [0,3,4,7]</li>
+						<li>Most left-packed between candidates: <strong>Prime form = [0,1,4,9]</strong></li>
+					</ul>
+				</section>
+			</section>
+
+			<section>
+				<h3>Set-Class Labels and Analysis Workflow</h3>
+				<ul>
+					<li>After prime form, identify Forte class label (e.g. 4-19)</li>
+					<li>Useful triad: <strong>pc content + prime form + ic vector</strong></li>
+					<li>Always relate abstract data to register, rhythm, articulation, and form</li>
+				</ul>
 			</section>
 
 			<!-- <section>
